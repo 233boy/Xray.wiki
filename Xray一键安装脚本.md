@@ -60,7 +60,7 @@
 
 <h2 id="搭建教程">搭建教程</h2>
 
-<p>如果是新手，请看：<a href="https://github.com/233boy/xray/wiki/Xray搭建详细图文教程" rel="nofollow" target="_blank">Xray搭建详细图文教程</a></p>
+<p>如果是新手，请看：<a href="https://github.com/233boy/Xray/wiki/Xray搭建详细图文教程" rel="nofollow" target="_blank">Xray搭建详细图文教程</a></p>
 
 <h2 id="安装">安装</h2>
 

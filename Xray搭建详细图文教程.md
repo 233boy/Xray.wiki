@@ -9,7 +9,7 @@
 
 <p>由于 Xray 的配置对于小白来说是非常不友好的，</p>
 
-<p>所以此 Xray 教程的 Xray 服务器端配置将会使用我本人撰写的 <a href="https://github.com/233boy/xray/wiki/Xray一键安装脚本" rel="nofollow" target="_blank">Xray 一键安装脚本</a></p>
+<p>所以此 Xray 教程的 Xray 服务器端配置将会使用我本人撰写的 <a href="https://github.com/233boy/Xray/wiki/Xray一键安装脚本" rel="nofollow" target="_blank">Xray 一键安装脚本</a></p>
 
 <p>这是一个对小白友好的 Xray 一键脚本，简化 Xray 安装和管理，你还可以快速打开 BBR 来优化 Xray</p>
 
@@ -21,7 +21,7 @@
 
 <p>手动配置 Xray 可能稍微会有亿点点复杂和麻烦</p>
 
-<p>但是有了本人所写的 <a href="https://github.com/233boy/xray/wiki/Xray一键安装脚本" rel="nofollow" target="_blank">Xray 一键安装脚本</a> 加持下，使用 Xray 明显轻松多了。</p>
+<p>但是有了本人所写的 <a href="https://github.com/233boy/Xray/wiki/Xray一键安装脚本" rel="nofollow" target="_blank">Xray 一键安装脚本</a> 加持下，使用 Xray 明显轻松多了。</p>
 
 <h2 id="流程">流程</h2>
 
@@ -1058,7 +1058,7 @@ Just My Socks 购买及使用
 
 <h2 id="xray-脚本说明">Xray 脚本说明</h2>
 
-<p>请看：<a href="https://github.com/233boy/xray/wiki/Xray一键安装脚本" rel="nofollow" target="_blank">Xray 一键安装脚本</a></p>
+<p>请看：<a href="https://github.com/233boy/Xray/wiki/Xray一键安装脚本" rel="nofollow" target="_blank">Xray 一键安装脚本</a></p>
 
 <p>哎呀，虽然脚本很好用，但是为了你能更加了解掌握各种使用技巧，还是建议看一虾吧！</p>
 
