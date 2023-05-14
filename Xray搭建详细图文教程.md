@@ -876,7 +876,7 @@ Just My Socks 购买及使用
 <h2 id="安装-xray">安装 Xray</h2>
 
 <p>输入下面命令回车，你可以复制过去，然后在 Xshell 界面按 Shift + Insert 即可粘贴，不能按 Ctrl + V 的。。</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">bash &lt;<span style="color:#f92672">(</span>wget -qO- https://github.com/233boy/Xray/raw/main/install.sh<span style="color:#f92672">)</span> -v v1.8.1</code></pre></div>
+<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">bash &lt;<span style="color:#f92672">(</span>wget -qO- -o- https://github.com/233boy/Xray/raw/main/install.sh<span style="color:#f92672">)</span> -v v1.8.1</code></pre></div>
 <p>说明：<code>-v v1.8.1</code> 参数是指定了使用 Xray v1.8.1 版本，为了更好使用 VLESS-XTLS-uTLS-REALITY 协议<br />
 由于 Xray 目前 (2023-5-13) 最新版本是 v1.7.5，如果不指定版本号，将会下载 v.1.7.5 版本</p>
 
