@@ -899,6 +899,8 @@ Just My Socks 购买及使用
 
 <p>此时你可以复制 URL 到相关软件 (例如 v2rayN) 去测试一下是否正常使用。</p>
 
+<p>如果无法正常使用，请尝试使用 <code>xray add ss auto auto aes-256-gcm</code> 添加一个 SS 来再测试一下</p>
+
 <h2 id="xray-管理面板">Xray 管理面板</h2>
 
 <p>现在可以尝试一下输入 <code>xray</code> 回车，即可管理 Xray</p>

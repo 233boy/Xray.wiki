@@ -106,6 +106,8 @@
 
 <p>此时你可以复制 URL 到相关软件 (例如 v2rayN) 去测试一下是否正常使用。</p>
 
+<p>如果无法正常使用，请尝试使用 <code>xray add ss auto auto aes-256-gcm</code> 添加一个 SS 来再测试一下</p>
+
 <h2 id="管理面板">管理面板</h2>
 
 <p>安装完成后，输入 <code>xray</code> 就能看到管理面板，如下图片所示</p>
