@@ -80,7 +80,7 @@
 
 <h2 id="安装">安装</h2>
 
-<p>系统支持：Ubuntu，Debian，CentOS，推荐使用 Ubuntu 22</p>
+<p>系统支持：Ubuntu，Debian，CentOS，推荐使用 Ubuntu 22，谨慎使用 CentOS，脚本可能无法正常运行！</p>
 
 <p>执行如下命令：</p>
 <div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">bash &lt;<span style="color:#f92672">(</span>wget -qO- -o- https://github.com/233boy/Xray/raw/main/install.sh<span style="color:#f92672">)</span> -v v1.8.1</code></pre></div>
