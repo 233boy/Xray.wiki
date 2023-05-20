@@ -135,6 +135,24 @@ Just My Socks 详细图文购买教程
 
 <p>提示，如果你不想执行任何功能，直接按 Enter 回车退出即可。</p>
 
+<h2 id="无法使用">无法使用</h2>
+
+<p>如果你的 VPS 有外部防火墙，请确保你已经开放了端口</p>
+
+<p>关闭防火墙</p>
+
+<p><code>systemctl stop firewalld; systemctl disable firewalld</code></p>
+
+<p>使用 <code>xray add ss auto auto aes-256-gcm</code> 添加一个 SS 看看能不能正常使用，如果正常使用，证明运行没有问题。</p>
+
+<p>提醒，默认安装的 Xray 内核为最新版本</p>
+
+<p>如果无法使用，可能是你客户端的内核太旧</p>
+
+<p>请尝试设置 VMessAEAD，某些客户端会有相关选项</p>
+
+<p>请更新你的客户端 Xray 内核跟服务器端版本保持一致！</p>
+
 <h2 id="快速入门">快速入门</h2>
 
 <p>Xray 脚本简化了很多流程，例如我们常用的是 (添加、更改、查看、删除) 配置，以下内容让你可以快速掌握使用</p>
