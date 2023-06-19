@@ -97,8 +97,8 @@ Just My Socks 详细图文购买教程
 <p>系统支持：Ubuntu，Debian，CentOS，推荐使用 Ubuntu 22，谨慎使用 CentOS，脚本可能无法正常运行！</p>
 
 <p>执行如下命令：</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">bash &lt;<span style="color:#f92672">(</span>wget -qO- -o- https://github.com/233boy/Xray/raw/main/install.sh<span style="color:#f92672">)</span> -v v1.8.1</code></pre></div>
-<p>说明：<code>-v v1.8.1</code> 参数是指定了使用 Xray v1.8.1 版本，为了更好使用 VLESS-XTLS-uTLS-REALITY 协议<br />
+<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">bash &lt;<span style="color:#f92672">(</span>wget -qO- -o- https://github.com/233boy/Xray/raw/main/install.sh<span style="color:#f92672">)</span> -v v1.8.3</code></pre></div>
+<p>说明：<code>-v v1.8.3</code> 参数是指定了使用 Xray v1.8.3 版本，为了更好使用 VLESS-XTLS-uTLS-REALITY 协议<br />
 由于 Xray 目前 (2023-5-13) 最新版本是 v1.7.5，如果不指定版本号，将会下载 v.1.7.5 版本</p>
 
 <p>但如果到时候 Xray 更新了新版本，就不用指定安装版本号了；</p>
@@ -827,7 +827,7 @@ Just My Socks 详细图文购买教程
 <ul>
 <li><code>xray update</code> -&gt; 更新核心<br /></li>
 <li><code>xray update core</code> -&gt; 更新核心<br /></li>
-<li><code>xray update core v1.8.1</code> -&gt; 更新核心，使用 v1.8.1 版本<br /></li>
+<li><code>xray update core v1.8.3</code> -&gt; 更新核心，使用 v1.8.3 版本<br /></li>
 <li><code>xray update sh</code> -&gt; 更新脚本<br /></li>
 <li><code>xray update caddy</code> -&gt; 更新 Caddy<br />
 <br /></li>
