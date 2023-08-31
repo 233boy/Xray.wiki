@@ -5,7 +5,7 @@
 
 <p>最好用的 Xray 脚本</p>
 
-<p>Github 地址：<a href="https://github.com/233boy/Xray" rel="nofollow" target="_blank">https://github.com/233boy/Xray</a></p>
+<p>Github 地址：<a href="https://github.com/233boy/Xray" target="_blank">https://github.com/233boy/Xray</a></p>
 
 <h2 id="特点">特点</h2>
 
@@ -78,9 +78,9 @@
 
 <p>如果你只是单纯的翻，墙需求，可以购买机场的，不用自己搭建什么的，省心省力。</p>
 
-<p>机场推荐： <a href="https://on.affpass.com/go/jms" rel="nofollow" target="_blank">Just My Socks</a></p>
+<p>机场推荐： <a href="https://on.affpass.com/go/jms" target="_blank">Just My Socks</a></p>
 
-<p><a href="https://on.affpass.com/go/jms" rel="nofollow" target="_blank">Just My Socks</a> 是搬瓦工提供的 Shadowsocks &amp; V2Ray 服务，不怕跑路，非国人商家，无须担心 IP 被墙问题。</p>
+<p><a href="https://on.affpass.com/go/jms" target="_blank">Just My Socks</a> 是搬瓦工提供的 Shadowsocks &amp; V2Ray 服务，不怕跑路，非国人商家，无须担心 IP 被墙问题。</p>
 
 <p>购买教程：
 <a href="https://bwgjms.com/post/how-to-buy-justmysocks/" target="_blank">
@@ -90,19 +90,14 @@ Just My Socks 详细图文购买教程
 
 <h2 id="搭建教程">搭建教程</h2>
 
-<p>如果是新手，请看：<a href="https://github.com/233boy/Xray/wiki/Xray搭建详细图文教程" rel="nofollow" target="_blank">Xray搭建详细图文教程</a></p>
+<p>如果是新手，请看：<a href="https://github.com/233boy/Xray/wiki/Xray搭建详细图文教程" target="_blank">Xray搭建详细图文教程</a></p>
 
 <h2 id="安装">安装</h2>
 
 <p>系统支持：Ubuntu，Debian，CentOS，推荐使用 Ubuntu 22，谨慎使用 CentOS，脚本可能无法正常运行！</p>
 
 <p>执行如下命令：</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">bash &lt;<span style="color:#f92672">(</span>wget -qO- -o- https://github.com/233boy/Xray/raw/main/install.sh<span style="color:#f92672">)</span> -v v1.8.3</code></pre></div>
-<p>说明：<code>-v v1.8.3</code> 参数是指定了使用 Xray v1.8.3 版本，为了更好使用 VLESS-XTLS-uTLS-REALITY 协议<br />
-由于 Xray 目前 (2023-5-13) 最新版本是 v1.7.5，如果不指定版本号，将会下载 v.1.7.5 版本</p>
-
-<p>但如果到时候 Xray 更新了新版本，就不用指定安装版本号了；</p>
-
+<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">bash &lt;<span style="color:#f92672">(</span>wget -qO- -o- https://github.com/233boy/Xray/raw/main/install.sh<span style="color:#f92672">)</span></code></pre></div>
 <h2 id="安装完成">安装完成</h2>
 
 <p>当你执行了上面的安装命令，并且没有错误提示的话，那么你就能看到类似下面的图片</p>
@@ -116,7 +111,7 @@ Just My Socks 详细图文购买教程
 
 <p>理论上，绝大多数情况下 15 秒内会安装完成，条件允许的情况下仅需一秒即可完成安装！</p>
 
-<p>超过 15 秒的你应该考虑换 VPS 了，推荐使用 <a href="https://on.affpass.com/go/bwg" rel="nofollow" target="_blank">搬瓦工 VPS</a></p>
+<p>超过 15 秒的你应该考虑换 VPS 了，推荐使用 <a href="https://on.affpass.com/go/bwg" target="_blank">搬瓦工 VPS</a></p>
 
 <p>为方便你快速使用，脚本在安装完成后会自动创建一个 VMess-TCP 配置。</p>
 
@@ -143,7 +138,7 @@ Just My Socks 详细图文购买教程
 
 <p>测试端口是否能连接上：</p>
 
-<p>打开：<a href="https://ping.sx/check-port" rel="nofollow" target="_blank">https://ping.sx/check-port</a></p>
+<p>打开：<a href="https://ping.sx/check-port" target="_blank">https://ping.sx/check-port</a></p>
 
 <p>Target 写你的 VPS IP，Port 写 V2Ray 的端口，然后点击 <code>Check</code>，如果 REACHABILITY 显示 <code>Timeout</code>，那是无法连接上端口</p>
 
@@ -456,7 +451,7 @@ Just My Socks 详细图文购买教程
 
 <p>提醒，如果你想要手动配置 TLS，请使用此选项，例如你想要用 NGINX 实现 TLS</p>
 
-<p>帮助说明：<a href="https://233boy.com/xray/no-auto-tls/" rel="nofollow" target="_blank">Xray 脚本 no-auto-tls 参数帮助说明</a></p>
+<p>帮助说明：<a href="https://233boy.com/xray/no-auto-tls/" target="_blank">Xray 脚本 no-auto-tls 参数帮助说明</a></p>
 
 <h2 id="name">[name]</h2>
 
@@ -903,13 +898,13 @@ Just My Socks 详细图文购买教程
 
 <h2 id="自动-tls-说明">自动 TLS 说明</h2>
 
-<p><a href="https://233boy.com/xray/caddy-auto-tls/" rel="nofollow" target="_blank">Xray 脚本自动 TLS 帮助说明</a></p>
+<p><a href="https://233boy.com/xray/caddy-auto-tls/" target="_blank">Xray 脚本自动 TLS 帮助说明</a></p>
 
 <h2 id="备份脚本">备份脚本</h2>
 
 <p>考虑到可能会有不可描述的事情发生，你可以将 Xray 脚本备份一下以防止万一。</p>
 
-<p>Github 地址：<a href="https://github.com/233boy/Xray" rel="nofollow" target="_blank">https://github.com/233boy/Xray</a></p>
+<p>Github 地址：<a href="https://github.com/233boy/Xray" target="_blank">https://github.com/233boy/Xray</a></p>
 
 <p>你可以 Fork 一份，如果本人一键删库跑路了，你也可以照样正常安装使用</p>
 
@@ -919,11 +914,11 @@ Just My Socks 详细图文购买教程
 
 <h2 id="关注我们">关注我们</h2>
 
-<p>Telegram 频道：<a href="https://t.me/tg2333" rel="nofollow" target="_blank">https://t.me/tg2333</a></p>
+<p>Telegram 频道：<a href="https://t.me/tg2333" target="_blank">https://t.me/tg2333</a></p>
 
-<p>Telegram 群组：<a href="https://t.me/tg233boy" rel="nofollow" target="_blank">https://t.me/tg233boy</a></p>
+<p>Telegram 群组：<a href="https://t.me/tg233boy" target="_blank">https://t.me/tg233boy</a></p>
 
 <h2 id="反馈问题">反馈问题</h2>
 
-<p><a href="https://github.com/233boy/xray/issues" rel="nofollow" target="_blank">https://github.com/233boy/xray/issues</a></p>
+<p><a href="https://github.com/233boy/xray/issues" target="_blank">https://github.com/233boy/xray/issues</a></p>
 </div>
