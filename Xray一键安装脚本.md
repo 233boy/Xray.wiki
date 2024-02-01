@@ -1,5 +1,5 @@
 <div class="post-content">
-<p>最好用的 Xray 一键安装脚本 &amp; 管理脚本</p>
+<p>最好用的 Xray 一键安装脚本 &amp; 管理脚本，自动创建 REALITY 协议；并且支持所有常见的协议</p>
 
 <h2 id="介绍">介绍</h2>
 
@@ -21,12 +21,12 @@
 <li>兼容 Xray 命令<br /></li>
 <li>强大的快捷参数<br /></li>
 <li>支持所有常用协议<br /></li>
+<li>一键添加 VLESS-REALITY (默认)<br /></li>
 <li>一键添加 Shadowsocks 2022<br /></li>
 <li>一键添加 VMess-(TCP/mKCP/QUIC)<br /></li>
 <li>一键添加 VMess-(WS/H2/gRPC)-TLS<br /></li>
 <li>一键添加 VLESS-(WS/H2/gRPC)-TLS<br /></li>
 <li>一键添加 Trojan-(WS/H2/gRPC)-TLS<br /></li>
-<li>一键添加 VLESS-XTLS-uTLS-REALITY<br /></li>
 <li>一键添加 VMess-(TCP/mKCP/QUIC) 动态端口<br /></li>
 <li>一键启用 BBR<br /></li>
 <li>一键更改伪装网站<br /></li>
@@ -63,7 +63,7 @@
 <li>VLESS-H2-TLS<br /></li>
 <li>VLESS-WS-TLS<br /></li>
 <li>VLESS-gRPC-TLS<br /></li>
-<li>VLESS-XTLS-uTLS-REALITY<br /></li>
+<li>VLESS-REALITY<br /></li>
 <li>Trojan-H2-TLS<br /></li>
 <li>Trojan-WS-TLS<br /></li>
 <li>Trojan-gRPC-TLS<br /></li>
@@ -104,7 +104,7 @@ Just My Socks 详细图文购买教程
 
 
 
-<img src="https://vip2.loli.io/2023/05/11/LsE5ibPmpQco1u4.png" alt="Xray 脚本安装完成"  loading="lazy" referrerPolicy="no-referrer">
+<img src="https://cdn.sa.net/2024/02/01/KguOJxNLlQPstir.png" alt="Xray 脚本安装完成"  loading="lazy" referrerPolicy="no-referrer">
 
 
 <p>脚本特意弄了一个时间显示，给反馈用来检测安装时间的&hellip;</p>
@@ -113,7 +113,7 @@ Just My Socks 详细图文购买教程
 
 <p>超过 15 秒的你应该考虑换 VPS 了，推荐使用 <a href="https://on.affpass.com/go/bwg" target="_blank">搬瓦工 VPS</a></p>
 
-<p>为方便你快速使用，脚本在安装完成后会自动创建一个 VMess-TCP 配置。</p>
+<p>为方便你快速使用，脚本在安装完成后会自动创建一个 VLESS-REALITY 配置</p>
 
 <p>此时你可以复制 URL 到相关软件 (例如 v2rayN) 去测试一下是否正常使用。</p>
 
@@ -177,7 +177,7 @@ Just My Socks 详细图文购买教程
 <ul>
 <li><p><code>xray add</code> -&gt; 添加配置</p></li>
 
-<li><p><code>xray add reality</code> -&gt; 添加一个 VLESS-XTLS-uTLS-REALITY 配置</p></li>
+<li><p><code>xray add reality</code> -&gt; 添加一个 VLESS-REALITY 配置</p></li>
 
 <li><p><code>xray add reality 443 auto dl.google.com</code> -&gt; 同上，自定义参数：端口使用 443， SNI 使用 dl.google.com</p></li>
 
@@ -281,7 +281,7 @@ Just My Socks 详细图文购买教程
 
 <p>可选参数详细说明如下：</p>
 
-<p>添加一个 VLESS-XTLS-uTLS-REALITY 配置<br />
+<p>添加一个 VLESS-REALITY 配置<br />
 可选参数：端口，UUID，SNI<br />
 用法: <code>xray add reality [port] [uuid] [sni]</code><br />
 举例:</p>
@@ -366,7 +366,7 @@ Just My Socks 详细图文购买教程
 
 <p>添加一个 VMess-(WS/H2/gRPC)-TLS 配置<br />
 可选参数：域名，UUID，路径<br />
-用法: <code>xray add [ws | h2 | grpc] [host] [uuid] [path]</code><br />
+用法: <code>xray add [ws | h2 | grpc] [host] [uuid] [/path]</code><br />
 举例:</p>
 
 <ul>
@@ -387,7 +387,7 @@ Just My Socks 详细图文购买教程
 
 <p>添加一个 VLESS-(WS/H2/gRPC)-TLS 配置<br />
 可选参数：域名，UUID，路径<br />
-用法: <code>xray add [vws | vh2 | vgrpc] [host] [uuid] [path]</code><br />
+用法: <code>xray add [vws | vh2 | vgrpc] [host] [uuid] [/path]</code><br />
 举例:</p>
 
 <ul>
@@ -408,7 +408,7 @@ Just My Socks 详细图文购买教程
 
 <p>添加一个 Trojan-(WS/H2/gRPC)-TLS 配置<br />
 可选参数：域名，UUID，路径<br />
-用法: <code>xray add [tws | th2 | tgrpc] [host] [uuid] [path]</code><br />
+用法: <code>xray add [tws | th2 | tgrpc] [host] [uuid] [/path]</code><br />
 举例:</p>
 
 <ul>
@@ -527,7 +527,7 @@ Just My Socks 详细图文购买教程
 
 <tr>
 <td>path</td>
-<td>[path]</td>
+<td>[/path]</td>
 <td>更改路径</td>
 <td>是</td>
 </tr>

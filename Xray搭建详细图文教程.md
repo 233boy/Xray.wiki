@@ -1,5 +1,5 @@
 <div class="post-content">
-<p>搭建 Xray 看这篇文章就够了！这是最详细的 Xray 搭建教程，详细的图文教程确保你可以百分百成功搭建 Xray 使用。</p>
+<p>搭建 Xray 看这篇文章就够了！这是最详细的 Xray 搭建教程，详细的图文教程确保你可以百分百成功搭建 Xray REALITY 协议使用。</p>
 
 <h2 id="前言">前言</h2>
 
@@ -41,7 +41,7 @@ Xshell 是一个 SSH 客户端，要登录 VPS，当然需要 SSH 客户端<br /
 <li>Xray 安装完成<br />
 此时你可以使用客户端配置 Xray 使用了<br /></li>
 <li>Xray 高级玩法<br />
-配置 VLESS-XTLS-uTLS-REALITY ，VMess-WS-TLS ， VLESS-gRPC-TLS，动态端口等<br />
+配置 VLESS-REALITY ，VMess-WS-TLS ， VLESS-gRPC-TLS，动态端口等<br />
 <br /></li>
 </ul>
 
@@ -946,14 +946,14 @@ Just My Socks 购买及使用
 
 
 
-<img src="https://vip2.loli.io/2023/05/11/LsE5ibPmpQco1u4.png" alt="Xray 脚本安装完成"  loading="lazy" referrerPolicy="no-referrer">
+<img src="https://cdn.sa.net/2024/02/01/KguOJxNLlQPstir.png" alt="Xray 脚本安装完成"  loading="lazy" referrerPolicy="no-referrer">
 
 
 <p>脚本特意弄了一个时间显示，给反馈用来检测安装时间的&hellip;</p>
 
 <p>理论上，绝大多数情况下 15秒内会安装完成</p>
 
-<p>为方便你快速使用，脚本在安装完成后会自动创建一个 VMess-TCP 配置。</p>
+<p>为方便你快速使用，脚本在安装完成后会自动创建一个 VLESS-REALITY 配置</p>
 
 <p>此时你可以复制 URL 到相关软件 (例如 v2rayN) 去测试一下是否正常使用。</p>
 
@@ -1017,7 +1017,7 @@ Just My Socks 购买及使用
 <ul>
 <li><p><code>xray add</code> -&gt; 添加配置</p></li>
 
-<li><p><code>xray add reality</code> -&gt; 添加一个 VLESS-XTLS-uTLS-REALITY 配置</p></li>
+<li><p><code>xray add reality</code> -&gt; 添加一个 VLESS-REALITY 配置</p></li>
 
 <li><p><code>xray add reality 443 auto dl.google.com</code> -&gt; 同上，自定义参数：端口使用 443， SNI 使用 dl.google.com</p></li>
 
@@ -1096,9 +1096,9 @@ Just My Socks 购买及使用
 
 <p>使用：<code>xray bbr</code> 便会自动打开 BBR 优化了！非常简单方便</p>
 
-<h2 id="vless-xtls-utls-reality">VLESS-XTLS-uTLS-REALITY</h2>
+<h2 id="vless-reality">VLESS-REALITY</h2>
 
-<p>实现 VLESS-XTLS-uTLS-REALITY 超级无敌简单的好吧，拜托！</p>
+<p>实现 VLESS-REALITY 超级无敌简单的好吧，拜托！</p>
 
 <p>输入 <code>xray add reality</code>  回车，即可！</p>
 
@@ -1152,7 +1152,7 @@ Just My Socks 购买及使用
 
 <p>VPS速度不好，用 mKCP</p>
 
-<p>处子之身，用 VLESS-XTLS-uTLS-REALITY</p>
+<p>处子之身，用 VLESS-REALITY</p>
 
 <h2 id="xray-脚本说明">Xray 脚本说明</h2>
 
