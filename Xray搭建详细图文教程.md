@@ -164,6 +164,17 @@ Just My Socks 详细图文购买教程
 <tr>
 <td align="center"><strong>限时推荐，CN2 GIA</strong></td>
 <td align="center">1 核</td>
+<td align="center">768MB</td>
+<td align="center">15 GB</td>
+<td align="center">1.5G</td>
+<td align="center">768GB / 月</td>
+<td align="center"><strong>$38 / 年</strong></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/145" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center"><strong>限时推荐，CN2 GIA</strong></td>
+<td align="center">1 核</td>
 <td align="center">512MB</td>
 <td align="center">10 GB</td>
 <td align="center">1G</td>
@@ -621,6 +632,17 @@ Just My Socks 详细图文购买教程
 </thead>
 
 <tbody>
+<tr>
+<td align="center"><strong>限时推荐，CN2 GIA</strong></td>
+<td align="center">1 核</td>
+<td align="center">768MB</td>
+<td align="center">15 GB</td>
+<td align="center">1.5G</td>
+<td align="center">768GB / 月</td>
+<td align="center"><strong>$38 / 年</strong></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/145" target="_blank">购买</a></td>
+</tr>
+
 <tr>
 <td align="center"><strong>限时推荐，CN2 GIA</strong></td>
 <td align="center">1 核</td>
@@ -1195,3 +1217,26 @@ Just My Socks 购买及使用
 <h2 id="分享">分享</h2>
 
 <p>如果这篇文章对你帮助的话，记得分享给你的小伙伴们哦！</p>
+
+<h2 id="机场备用">机场备用</h2>
+
+<p>为防止自建节点不可用，可考虑购买一个机场作为备用方案，以防止失联</p>
+
+<p>机场推荐： <a href="https://justmysocks.xyz/justmysocks-v2ray/" target="_blank">Just My Socks</a></p>
+
+<p><a href="https://justmysocks.xyz/justmysocks-v2ray/" target="_blank">Just My Socks</a> 是搬瓦工提供的服务，不怕跑路，非国人商家，无须担心 IP 被墙问题。</p>
+
+<p>购买教程：<a href="https://justmysocks.xyz/justmysocks-v2ray/" target="_blank">Just My Socks 购买及使用</a></p>
+
+<h2 id="其他">其他</h2>
+
+<p>请勿违反国家法律法规，否则后果自负！</p>
+
+<p>低调低调低调。</p>
+
+<h2 id="结束">结束</h2>
+
+<p>我有写少了什么吗？我这种小小白萌新看了这教程都觉得很明白了啊。</p>
+
+<p>一次不会，那么就两次，还是不会，那就再来一次。可还是不会啊？大佬请收下我的膝盖。</p>
+</div>
