@@ -868,6 +868,10 @@ Just My Socks 详细图文购买教程
 
 <p>使用：<code>xray uninstall</code></p>
 
+<h2 id="设置dns">设置DNS</h2>
+
+<p>请看：<a href="https://233boy.com/xray/xray-dns.md">Xray 脚本 DNS 设置</a></p>
+
 <h2 id="中转">中转</h2>
 
 <p>如果你需要使用 A 机器转发流量到 B 机器</p>
