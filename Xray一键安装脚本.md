@@ -63,6 +63,7 @@
 <li>VLESS-H2-TLS<br /></li>
 <li>VLESS-WS-TLS<br /></li>
 <li>VLESS-gRPC-TLS<br /></li>
+<li>VLESS-SplitHTTP-TLS<br /></li>
 <li>VLESS-REALITY<br /></li>
 <li>Trojan-H2-TLS<br /></li>
 <li>Trojan-WS-TLS<br /></li>
@@ -393,7 +394,7 @@ Just My Socks 详细图文购买教程
 
 <p>&ndash;</p>
 
-<p>添加一个 VLESS-(WS/H2/gRPC)-TLS 配置<br />
+<p>添加一个 VLESS-(WS/H2/gRPC/SplitHTTP)-TLS 配置<br />
 可选参数：域名，UUID，路径<br />
 用法: <code>xray add [vws | vh2 | vgrpc] [host] [uuid] [/path]</code><br />
 举例:</p>
@@ -402,6 +403,8 @@ Just My Socks 详细图文购买教程
 <li><p><code>xray add vws</code> -&gt; 添加一个 VLESS-WS-TLS 配置</p></li>
 
 <li><p><code>xray add vh2</code> -&gt; 添加一个 VLESS-H2-TLS 配置</p></li>
+
+<li><p><code>xray add vsh</code> -&gt; 添加一个 VLESS-SplitHTTP-TLS 配置</p></li>
 
 <li><p><code>xray add vgrpc</code> -&gt; 添加一个 VLESS-gRPC-TLS 配置</p></li>
 
