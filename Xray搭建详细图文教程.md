@@ -1,5 +1,5 @@
 <div class="post-content">
-<p>搭建 Xray 看这篇文章就够了！这是最详细的 Xray 搭建教程，详细的图文教程确保你可以百分百成功搭建 Xray REALITY 协议使用。</p>
+<p>搭建 Xray 看这篇文章就够了！这是最详细的 Xray 搭建教程，详细的图文教程确保你可以百分百成功搭建 Xray REALITY XHTTP 等协议使用。</p>
 
 <h2 id="前言">前言</h2>
 
@@ -1191,6 +1191,16 @@ Just My Socks 购买及使用
 <p>输入 <code>xray add reality</code>  回车，即可！</p>
 
 <p>什么偷证书，没有的事，别瞎说</p>
+
+<h2 id="vless-xhttp-tls">VLESS-XHTTP-TLS</h2>
+
+<p>使用最新的 Xray VLESS-XHTTP-TLS 超级无敌简单，前提是要拥有一个能正常解析的域名 (并且知道怎么解析域名)</p>
+
+<p>服务器输入 <code>xray add xhttp</code> 回车，输入域名，搞定。</p>
+
+<p>备注，Xray VLESS XHTTP 协议有很多高级的玩法</p>
+
+<p>但脚本目前仅实现最简单实用的 VLESS-XHTTP-TLS，并且这个配置还可以套 CDN 使用，非常完美！</p>
 
 <h2 id="mkcp">mKCP</h2>
 

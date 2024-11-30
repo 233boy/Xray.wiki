@@ -1,5 +1,5 @@
 <div class="post-content">
-<p>最好用的 Xray 一键安装脚本 &amp; 管理脚本，自动创建 REALITY 协议；并且支持所有常见的协议</p>
+<p>最好用的 Xray 一键安装脚本 &amp; 管理脚本，自动创建 REALITY 协议；并且支持 XHTTP 等所有常见的协议</p>
 
 <h2 id="介绍">介绍</h2>
 
@@ -25,7 +25,7 @@
 <li>一键添加 Shadowsocks 2022<br /></li>
 <li>一键添加 VMess-(TCP/mKCP/QUIC)<br /></li>
 <li>一键添加 VMess-(WS/H2/gRPC)-TLS<br /></li>
-<li>一键添加 VLESS-(WS/H2/gRPC)-TLS<br /></li>
+<li>一键添加 VLESS-(WS/H2/gRPC/XHTTP)-TLS<br /></li>
 <li>一键添加 Trojan-(WS/H2/gRPC)-TLS<br /></li>
 <li>一键添加 VMess-(TCP/mKCP/QUIC) 动态端口<br /></li>
 <li>一键启用 BBR<br /></li>
@@ -56,14 +56,14 @@
 <ul>
 <li>VMess-TCP<br /></li>
 <li>VMess-mKCP<br /></li>
-<li>VMess-QUIC<br /></li>
+<li><del>VMess-QUIC</del><br /></li>
 <li>VMess-H2-TLS<br /></li>
 <li>VMess-WS-TLS<br /></li>
 <li>VMess-gRPC-TLS<br /></li>
 <li>VLESS-H2-TLS<br /></li>
 <li>VLESS-WS-TLS<br /></li>
 <li>VLESS-gRPC-TLS<br /></li>
-<li>VLESS-SplitHTTP-TLS<br /></li>
+<li>VLESS-XHTTP-TLS<br /></li>
 <li>VLESS-REALITY<br /></li>
 <li>Trojan-H2-TLS<br /></li>
 <li>Trojan-WS-TLS<br /></li>
@@ -71,7 +71,7 @@
 <li>Shadowsocks<br /></li>
 <li>VMess-TCP-dynamic-port<br /></li>
 <li>VMess-mKCP-dynamic-port<br /></li>
-<li>VMess-QUIC-dynamic-port<br />
+<li><del>VMess-QUIC-dynamic-port</del><br />
 <br /></li>
 </ul>
 
@@ -341,13 +341,13 @@ Just My Socks 详细图文购买教程
 
 <li><p><code>xray add kcp</code> -&gt; 添加一个 VMess-mKCP 配置</p></li>
 
-<li><p><code>xray add quic</code> -&gt; 添加一个 VMess-QUIC 配置</p></li>
+<li><p><del><code>xray add quic</code> -&gt; 添加一个 VMess-QUIC 配置</del></p></li>
 
 <li><p><code>xray add tcp 233 auto http</code> -&gt; 端口使用 233，伪装类型使用 http</p></li>
 
 <li><p><code>xray add kcp 234 auto dtls</code> -&gt; 端口使用 234，伪装类型使用 dtls</p></li>
 
-<li><p><code>xray add quic 235 auto wechat-video</code> -&gt; 端口使用 235，伪装类型使用 wechat-video</p></li>
+<li><p><del><code>xray add quic 235 auto wechat-video</code> -&gt; 端口使用 235，伪装类型使用 wechat-video</del></p></li>
 </ul>
 
 <p>&ndash;</p>
@@ -362,13 +362,13 @@ Just My Socks 详细图文购买教程
 
 <li><p><code>xray add kcpd</code> -&gt; 添加一个 VMess-mKCP 动态端口配置</p></li>
 
-<li><p><code>xray add quicd</code> -&gt; 添加一个 VMess-QUIC 动态端口配置</p></li>
+<li><p><del><code>xray add quicd</code> -&gt; 添加一个 VMess-QUIC 动态端口配置</del></p></li>
 
 <li><p><code>xray add tcpd 223 auto http 2333 3333</code> -&gt; 端口使用 233，伪装类型使用 http，动态端口使用 2333-3333</p></li>
 
 <li><p><code>xray add kcpd auto auto dtls 2333 2444</code> -&gt; 伪装类型使用 dtls，动态端口 2333-2444</p></li>
 
-<li><p><code>xray add quicd 456 auto dtls 4567 5678</code> -&gt; 端口使用 456，伪装类型使用 dtls，动态端口使用 4567-5678</p></li>
+<li><p><del><code>xray add quicd 456 auto dtls 4567 5678</code> -&gt; 端口使用 456，伪装类型使用 dtls，动态端口使用 4567-5678</del></p></li>
 </ul>
 
 <p>&ndash;</p>
@@ -394,7 +394,7 @@ Just My Socks 详细图文购买教程
 
 <p>&ndash;</p>
 
-<p>添加一个 VLESS-(WS/H2/gRPC/SplitHTTP)-TLS 配置<br />
+<p>添加一个 VLESS-(WS/H2/gRPC/XHTTP)-TLS 配置<br />
 可选参数：域名，UUID，路径<br />
 用法: <code>xray add [vws | vh2 | vgrpc] [host] [uuid] [/path]</code><br />
 举例:</p>
@@ -404,7 +404,7 @@ Just My Socks 详细图文购买教程
 
 <li><p><code>xray add vh2</code> -&gt; 添加一个 VLESS-H2-TLS 配置</p></li>
 
-<li><p><code>xray add vsh</code> -&gt; 添加一个 VLESS-SplitHTTP-TLS 配置</p></li>
+<li><p><code>xray add xhttp</code> -&gt; 添加一个 VLESS-XHTTP-TLS 配置</p></li>
 
 <li><p><code>xray add vgrpc</code> -&gt; 添加一个 VLESS-gRPC-TLS 配置</p></li>
 
