@@ -331,9 +331,9 @@ Just My Socks 详细图文购买教程
 
 <p>&ndash;</p>
 
-<p>添加一个 VMess-(TCP/mKCP/QUIC) 配置<br />
+<p>添加一个 VMess-(TCP/mKCP) 配置<br />
 可选参数：端口，UUID，伪装类型<br />
-用法：<code>xray add [tcp | kcp | quic] [port] [uuid] [type]</code><br />
+用法：<code>xray add [tcp | kcp] [port] [uuid] [type]</code><br />
 举例：</p>
 
 <ul>
@@ -352,9 +352,9 @@ Just My Socks 详细图文购买教程
 
 <p>&ndash;</p>
 
-<p>添加一个 VMess-(TCP/mKCP/QUIC) 动态端口配置<br />
+<p>添加一个 VMess-(TCP/mKCP) 动态端口配置<br />
 可选参数：端口，UUID，伪装类型，动态开始端口，动态结束端口<br />
-用法：<code>xray add [tcpd | kcpd | quicd] [port] [uuid] [type] [start] [end]</code><br />
+用法：<code>xray add [tcpd | kcpd] [port] [uuid] [type] [start] [end]</code><br />
 举例：</p>
 
 <ul>
@@ -375,19 +375,19 @@ Just My Socks 详细图文购买教程
 
 <p>添加一个 VMess-(WS/H2/gRPC)-TLS 配置<br />
 可选参数：域名，UUID，路径<br />
-用法: <code>xray add [ws | h2 | grpc] [host] [uuid] [/path]</code><br />
+用法: <code>xray add [ws | grpc] [host] [uuid] [/path]</code><br />
 举例:</p>
 
 <ul>
 <li><p><code>xray add ws</code> -&gt; 添加一个 VMess-WS-TLS 配置</p></li>
 
-<li><p><code>xray add h2</code> -&gt; 添加一个 VMess-H2-TLS 配置</p></li>
+<li><p><del><code>xray add h2</code> -&gt; 添加一个 VMess-H2-TLS 配置</del></p></li>
 
 <li><p><code>xray add grpc</code> -&gt; 添加一个 VMess-gRPC-TLS 配置</p></li>
 
 <li><p><code>xray add ws 233boy.com</code> -&gt; 域名使用 233boy.com</p></li>
 
-<li><p><code>xray add h2 233boy.com auto /h2</code> -&gt; 域名使用 233boy.com，路径使用 /h2</p></li>
+<li><p><code>xray add ws 233boy.com auto /ws</code> -&gt; 域名使用 233boy.com，路径使用 /h2</p></li>
 
 <li><p><code>xray add grpc 233boy.com auto /grpc</code> -&gt; 域名使用 233boy.com，路径使用 /grpc</p></li>
 </ul>
@@ -396,13 +396,13 @@ Just My Socks 详细图文购买教程
 
 <p>添加一个 VLESS-(WS/H2/gRPC/XHTTP)-TLS 配置<br />
 可选参数：域名，UUID，路径<br />
-用法: <code>xray add [vws | vh2 | vgrpc] [host] [uuid] [/path]</code><br />
+用法: <code>xray add [vws | vgrpc] [host] [uuid] [/path]</code><br />
 举例:</p>
 
 <ul>
 <li><p><code>xray add vws</code> -&gt; 添加一个 VLESS-WS-TLS 配置</p></li>
 
-<li><p><code>xray add vh2</code> -&gt; 添加一个 VLESS-H2-TLS 配置</p></li>
+<li><p><del><code>xray add vh2</code> -&gt; 添加一个 VLESS-H2-TLS 配置</del></p></li>
 
 <li><p><code>xray add xhttp</code> -&gt; 添加一个 VLESS-XHTTP-TLS 配置</p></li>
 
@@ -410,7 +410,7 @@ Just My Socks 详细图文购买教程
 
 <li><p><code>xray add vws 233boy.com</code> -&gt; 域名使用 233boy.com</p></li>
 
-<li><p><code>xray add vh2 233boy.com auto /h2</code> -&gt; 域名使用 233boy.com，路径使用 /h2</p></li>
+<li><p><code>xray add vws 233boy.com auto /ws</code> -&gt; 域名使用 233boy.com，路径使用 /ws</p></li>
 
 <li><p><code>xray add vgrpc 233boy.com auto /grpc</code> -&gt; 域名使用 233boy.com，路径使用 /grpc</p></li>
 </ul>
@@ -419,19 +419,19 @@ Just My Socks 详细图文购买教程
 
 <p>添加一个 Trojan-(WS/H2/gRPC)-TLS 配置<br />
 可选参数：域名，UUID，路径<br />
-用法: <code>xray add [tws | th2 | tgrpc] [host] [uuid] [/path]</code><br />
+用法: <code>xray add [tws | tgrpc] [host] [uuid] [/path]</code><br />
 举例:</p>
 
 <ul>
 <li><p><code>xray add tws</code> -&gt; 添加一个 Trojan-WS-TLS 配置</p></li>
 
-<li><p><code>xray add th2</code> -&gt; 添加一个 Trojan-H2-TLS 配置</p></li>
+<li><p><del><code>xray add th2</code> -&gt; 添加一个 Trojan-H2-TLS 配置</del></p></li>
 
 <li><p><code>xray add tgrpc</code> -&gt; 添加一个 Trojan-gRPC-TLS 配置</p></li>
 
 <li><p><code>xray add tws 233boy.com</code> -&gt; 域名使用 233boy.com</p></li>
 
-<li><p><code>xray add th2 233boy.com auto /h2</code> -&gt; 域名使用 233boy.com，路径使用 /h2</p></li>
+<li><p><code>xray add tws 233boy.com auto /ws</code> -&gt; 域名使用 233boy.com，路径使用 /ws</p></li>
 
 <li><p><code>xray add tgrpc 233boy.com auto /grpc</code> -&gt; 域名使用 233boy.com，路径使用 /grpc</p></li>
 </ul>
@@ -457,14 +457,14 @@ Just My Socks 详细图文购买教程
 <ul>
 <li><code>xray no-auto-tls</code><br /></li>
 <li><code>xray no-auto-tls ws</code><br /></li>
-<li><code>xray no-auto-tls vh2 233boy.com</code><br /></li>
+<li><code>xray no-auto-tls vws 233boy.com</code><br /></li>
 <li><code>xray no-auto-tls tgrpc 233boy.com</code><br />
 <br /></li>
 </ul>
 
 <p>提醒，如果你想要手动配置 TLS，请使用此选项，例如你想要用 NGINX 实现 TLS</p>
 
-<p>帮助说明：<a href="https://233boy.com/xray/no-auto-tls/" target="_blank">Xray 脚本 no-auto-tls 参数帮助说明</a></p>
+<p>帮助说明：<a href="https://233boy.com/xray/no-auto-tls/">Xray 脚本 no-auto-tls 参数帮助说明</a></p>
 
 <h2 id="name">[name]</h2>
 

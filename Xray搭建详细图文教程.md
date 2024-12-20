@@ -1226,13 +1226,13 @@ Just My Socks 购买及使用
 
 <p>服务器输入 <code>xray add ws</code> 回车，输入域名，搞定。</p>
 
-<h2 id="vless-h2-tls">VLESS-H2-TLS</h2>
+<h2 id="vless-ws-tls">VLESS-WS-TLS</h2>
 
-<p>实现 VLESS-H2-TLS 超级无敌简单，前提是要拥有一个能正常解析的域名 (并且知道怎么解析域名)</p>
+<p>实现 VLESS-WS-TLS 超级无敌简单，前提是要拥有一个能正常解析的域名 (并且知道怎么解析域名)</p>
 
-<p>服务器输入 <code>xray add vh2</code> 回车，输入域名，搞定。</p>
+<p>服务器输入 <code>xray add vws</code> 回车，输入域名，搞定。</p>
 
-<p>备注，VLESS-H2-TLS 相比 VMess-WS-TLS，在浏览网页时有一些优势，速度是差不多的啦</p>
+<p>备注，VLESS-WS-TLS 相比 VMess-WS-TLS，在浏览网页时有一些优势，速度是差不多的啦</p>
 
 <h2 id="trojan-grpc-tls">Trojan-gRPC-TLS</h2>
 
