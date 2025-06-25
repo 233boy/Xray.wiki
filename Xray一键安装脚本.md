@@ -860,7 +860,19 @@ Just My Socks 详细图文购买教程
 
 <p>log 参数是用来查看 Xray 运行的实时日志</p>
 
-<p>使用：<code>xray log</code></p>
+<p>用法: <code>xray log [debug | info | warning | error | none | del]</code></p>
+
+<p>举例：</p>
+
+<ul>
+<li><code>xray log</code> -&gt; 查看日志<br /></li>
+<li><code>xray log [level]</code> -&gt; 设定 log 级别<br />
+<br /></li>
+</ul>
+
+<p>由于每个人日常使用需求不同，为了避免 log 生成太大的文件占用硬盘空间，请考虑使用 <code>xray log del</code> 来删除日志文件；</p>
+
+<p>或者直接使用 <code>xray log none</code> 直接禁止生成 log 文件。</p>
 
 <h2 id="status">status</h2>
 
